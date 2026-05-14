@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique Estate Edits</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="relative min-h-screen bg-[url('img/image.png')] bg-cover bg-center">
+<!-- Navbar -->
+<nav class="absolute top-0 left-0 w-full z-50 
+bg-black/40 backdrop-blur-md">
+
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
+
+    <!-- Logo -->
+    <div class="flex items-center space-x-3 ml-4"> <!-- Added ml-4 and increased spacing -->
+      <img src="img/logo.png" class="w-12" /> <!-- Bigger logo -->
+      <span class="text-white text-2xl font-semibold tracking-wide">
+        
+      </span>
+    </div>
+
+    <!-- Menu -->
+    <ul class="hidden md:flex space-x-10 text-white text-base font-medium">
+      
+      <li>
+        <a href="index.html" 
+           class="px-4 py-2 rounded-3xl border border-transparent
+                  hover:border-yellow-300 hover:text-white 
+                  duration-300 transition">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="#" 
+           class="px-4 py-2 rounded-3xl border border-transparent
+                  hover:border-yellow-300 hover:text-white 
+                  duration-300 transition">
+          About
+        </a>
+      </li>
+
+      <li>
+        <a href="category.html" 
+           class="px-4 py-2 rounded-3xl border border-transparent
+                  hover:border-yellow-300 hover:text-white 
+                  duration-300 transition">
+          Categories
+        </a>
+      </li>
+
+      <li>
+        <a href="aboutus.html" 
+           class="px-4 py-2 rounded-3xl border border-transparent
+                  hover:border-yellow-300 hover:text-white 
+                  duration-300 transition">
+          Contact
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- Cart Icon -->
+    <div>
+      <img src="img/cart.png" 
+           class="w-7 cursor-pointer hover:scale-110 transition duration-300" />
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- Contact Section -->
+<section id="contact" class="relative py-24 bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#0f172a] text-white overflow-hidden">
+
+  <!-- Background Glow Effect -->
+  <div class="absolute top-0 left-0 w-72 h-72 bg-yellow-400/20 blur-3xl rounded-full"></div>
+  <div class="absolute bottom-0 right-0 w-72 h-72 bg-yellow-400/20 blur-3xl rounded-full"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold">
+        Get In <span class="text-yellow-300">Touch</span>
+      </h2>
+      <p class="text-gray-300 mt-4">
+        Have questions? We are here to help you 24/7.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Glass Form -->
+      <div class="backdrop-blur-xl bg-white/10 border border-white/20 p-10 rounded-3xl shadow-2xl">
+        <form class="space-y-6">
+
+          <input type="text" placeholder="Full Name"
+            class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-yellow-400 placeholder-gray-300">
+
+          <input type="email" placeholder="Email Address"
+            class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-yellow-400 placeholder-gray-300">
+
+          <textarea rows="4" placeholder="Your Message"
+            class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-yellow-400 placeholder-gray-300"></textarea>
+
+          <button
+            class="w-full bg-yellow-400 hover:bg-yellow-600 text-black font-semibold py-3 rounded-lg transition duration-300 shadow-lg shadow-yellow-400/40">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+
+      <!-- Map with Glow Border -->
+      <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-yellow-400/40">
+        <iframe
+          src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          class="w-full h-[450px] border-0">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- WhatsApp Button -->
+<a id="whatsappBtn" href="https://wa.me/923001234567" target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 
+          text-white px-6 py-3 rounded-full shadow-lg 
+          flex items-center gap-2 transition duration-300 opacity-0 pointer-events-none">
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M20.52 3.48A11.923 11.923 0 0012 0C5.373 0 0 5.373 0 12a11.924 11.924 0 001.948 6.74l-1.97 7.216 7.397-1.947A11.924 11.924 0 0012 24c6.627 0 12-5.373 12-12 0-3.2-1.247-6.207-3.48-8.52zM12 22c-2.124 0-4.102-.66-5.74-1.78l-.41-.26-4.392 1.154 1.154-4.392-.26-.41A9.962 9.962 0 012 12c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10zm5.7-7.293l-1.12-.517c-.147-.07-.335-.1-.503-.033-.574.196-1.107.472-1.593.818-.487.345-.94.767-1.366 1.25-.146.162-.344.277-.555.327-.44.104-.88-.133-1.043-.55-.385-.977-.62-2.01-.686-3.06-.022-.356.197-.684.503-.88l1.062-.813c.138-.105.168-.287.078-.428l-1.13-1.856c-.128-.21-.408-.277-.626-.154-.505.27-1.04.512-1.598.72-.216.08-.32.33-.227.544l.74 1.756c.08.187.046.404-.087.57-.31.36-.618.73-.92 1.104-.15.18-.14.44.023.61l1.2 1.4c.162.19.36.348.578.466.406.207.852.355 1.307.44.336.062.676.097 1.02.1.505.005.99-.02 1.475-.086.293-.04.578-.105.855-.19.35-.107.64-.332.82-.656.188-.337.268-.72.236-1.105a.78.78 0 00-.37-.57z"/>
+  </svg>
+  <span class="font-semibold">WhatsApp</span>
+</a>
+                      <!-- Footer -->
+<footer class="bg-gradient-to-r from-[#0f172a] via-[#111827] to-[#0f172a] text-gray-300 pt-16 pb-10">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+
+    <!-- Brand -->
+    <div>
+      <h3 class="text-3xl font-bold text-white mb-4">
+        Gro<span class="text-yellow-400">cify</span>
+      </h3>
+      <p class="text-gray-400 leading-relaxed">
+        Delivering fresh groceries to your doorstep in just 10 minutes.
+        Fast, affordable & reliable.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a href="#" class="hover:text-yellow-400 transition">Home</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">About</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">Features</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Contact</h4>
+      <ul class="space-y-3">
+        <li>📍 123 Fresh Market Street</li>
+        <li>📞 +1 234 567 890</li>
+        <li>📧 support@grocify.com</li>
+        <li>⏰ Open 24/7</li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Subscribe</h4>
+      <p class="text-gray-400 mb-4">Get exclusive offers & discounts.</p>
+      <div class="flex">
+        <input type="email" placeholder="Your email"
+          class="w-full px-4 py-2 rounded-l-lg bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-yellow-400 text-white placeholder-gray-400">
+        <button class="bg-yellow-400 px-5 rounded-r-lg text-black font-semibold hover:bg-yellow-500 transition">
+          →
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center text-gray-500 mt-12 border-t border-white/10 pt-6">
+    © 2026 Grocify. All Rights Reserved.
+  </div>
+</footer>
+<script>
+  const whatsappBtn = document.getElementById('whatsappBtn');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 200) { // Show after scrolling 200px
+      whatsappBtn.classList.remove('opacity-0', 'pointer-events-none');
+      whatsappBtn.classList.add('opacity-100', 'pointer-events-auto');
+    } else {
+      whatsappBtn.classList.add('opacity-0', 'pointer-events-none');
+      whatsappBtn.classList.remove('opacity-100', 'pointer-events-auto');
+    }
+  });
+</script>
+</body>
+</html>

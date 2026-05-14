@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Category Page</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 transition duration-300">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full z-50 
+bg-white dark:bg-black/70 backdrop-blur-md shadow-lg transition-colors duration-300">
+
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
+
+    <!-- Logo -->
+    <div class="flex items-center space-x-3">
+      <img src="img/logo.png" class="w-12" />
+      <span class="text-gray-900 dark:text-black text-2xl font-semibold tracking-wide">
+        Grocery
+      </span>
+    </div>
+
+    <!-- Menu -->
+    <ul class="hidden md:flex space-x-8 text-gray-900 dark:text-white text-base font-medium">
+      <li><a href="index.html" class="hover:text-yellow-300 transition">Home</a></li>
+      <li><a href="#" class="hover:text-yellow-300 transition">About</a></li>
+      <li><a href="category.html" class="hover:text-yellow-300 transition">Categories</a></li>
+      <li><a href="aboutus.html" class="hover:text-yellow-300 transition">Contact</a></li>
+    </ul>
+
+    <!-- Right Side (Cart + Toggle) -->
+    <div class="flex items-center space-x-4">
+
+      <!-- Dark Mode Toggle -->
+      <button onclick="document.documentElement.classList.toggle('dark')" 
+        class="px-3 py-1 rounded-lg bg-gray-200 dark:bg-gray-700 text-sm font-semibold transition">
+        🌙
+      </button>
+
+      <!-- Cart Icon -->
+      <img src="img/cart.png" 
+           class="w-7 cursor-pointer  dark:text-black hover:scale-110 transition duration-300" />
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- Add spacing so content doesn't hide under fixed navbar -->
+<div class="pt-24">
+
+  <!-- BANNER -->
+  <section class="max-w-7xl mx-auto px-6">
+    <div class="bg-green-100 dark:bg-gray-800 rounded-xl p-8 flex flex-col md:flex-row items-center justify-between">
+      <div>
+        <h2 class="text-4xl font-bold text-yellow-400 dark:text-green-400">
+          Grocery Shopping
+        </h2>
+        <p class="mt-2 text-gray-600 dark:text-gray-300">
+          Fresh & affordable products
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e"
+           class="w-64 mt-4 md:mt-0 rounded-lg shadow-lg">
+    </div>
+  </section>
+
+  <!-- MAIN SECTION -->
+  <div class="max-w-7xl mx-auto px-6 mt-8 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- SIDEBAR -->
+    <aside class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-md">
+      <h3 class="text-lg font-semibold mb-4 text-yellow-400 dark:text-green-400">
+        Categories
+      </h3>
+      <ul class="space-y-3 text-gray-700 dark:text-gray-300">
+        <li class="hover:text-green-500 cursor-pointer">Vegetables</li>
+        <li class="hover:text-green-500 cursor-pointer">Fruits</li>
+        <li class="hover:text-green-500 cursor-pointer">Dairy</li>
+        <li class="hover:text-green-500 cursor-pointer">Bakery</li>
+        <li class="hover:text-green-500 cursor-pointer">Organic</li>
+      </ul>
+
+      <div class="mt-6  bg-yellow-400 dark:bg-green-500 text-white p-4 rounded-lg text-center">
+        <p class="font-bold">50% OFF</p>
+        <p class="text-sm">Hurry! Limited Time</p>
+      </div>
+    </aside>
+
+    <!-- PRODUCTS -->
+    <section class="md:col-span-3">
+      <h3 class="text-2xl text-center font-semibold mb-6 text-yellow-400 dark:text-green-400">
+     Frequently bought
+      </h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-4 hover:scale-105 transition">
+          <img src="img/cauliflower_whole_raw_2.jpg"
+               class="rounded-lg mb-4 h-40 w-full object-cover">
+          <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+            Fresh Cauliflower
+          </h4>
+          <p class="text-yellow-400 dark:text-green-400 font-bold mt-2">
+            $15.99
+          </p>
+          <button class="mt-3 w-full bg-green-500 hover:bg-green-600 text-white py-2 rounded-lg">
+            Add to Cart
+          </button>
+        </div>
+ <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-4 hover:scale-105 transition">
+          <img src="img/pexels-pixabay-209439.jpg"
+               class="rounded-lg mb-4 h-40 w-full object-cover">
+          <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+            Apple
+          </h4>
+          <p class="text-yellow-400 dark:text-green-400 font-bold mt-2">
+            $10.99
+          </p>
+          <button class="mt-3 w-full bg-green-500 hover:bg-green-600 text-white py-2 rounded-lg">
+            Add to Cart
+          </button>
+        </div>
+         <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-4 hover:scale-105 transition">
+          <img src="img/OIP.jfif"
+               class="rounded-lg mb-4 h-40 w-full object-cover">
+          <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+            Onion
+          </h4>
+          <p class="text-yellow-400 dark:text-green-400 font-bold mt-2">
+            $15.99
+          </p>
+          <button class="mt-3 w-full bg-green-500 hover:bg-green-600 text-white py-2 rounded-lg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+</div> <!-- End pt-24 wrapper -->
+
+</div> 
+  <!-- WhatsApp Button -->
+<a id="whatsappBtn" href="https://wa.me/923001234567" target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 
+          text-white px-6 py-3 rounded-full shadow-lg 
+          flex items-center gap-2 transition duration-300 opacity-0 pointer-events-none">
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M20.52 3.48A11.923 11.923 0 0012 0C5.373 0 0 5.373 0 12a11.924 11.924 0 001.948 6.74l-1.97 7.216 7.397-1.947A11.924 11.924 0 0012 24c6.627 0 12-5.373 12-12 0-3.2-1.247-6.207-3.48-8.52zM12 22c-2.124 0-4.102-.66-5.74-1.78l-.41-.26-4.392 1.154 1.154-4.392-.26-.41A9.962 9.962 0 012 12c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10zm5.7-7.293l-1.12-.517c-.147-.07-.335-.1-.503-.033-.574.196-1.107.472-1.593.818-.487.345-.94.767-1.366 1.25-.146.162-.344.277-.555.327-.44.104-.88-.133-1.043-.55-.385-.977-.62-2.01-.686-3.06-.022-.356.197-.684.503-.88l1.062-.813c.138-.105.168-.287.078-.428l-1.13-1.856c-.128-.21-.408-.277-.626-.154-.505.27-1.04.512-1.598.72-.216.08-.32.33-.227.544l.74 1.756c.08.187.046.404-.087.57-.31.36-.618.73-.92 1.104-.15.18-.14.44.023.61l1.2 1.4c.162.19.36.348.578.466.406.207.852.355 1.307.44.336.062.676.097 1.02.1.505.005.99-.02 1.475-.086.293-.04.578-.105.855-.19.35-.107.64-.332.82-.656.188-.337.268-.72.236-1.105a.78.78 0 00-.37-.57z"/>
+  </svg>
+  <span class="font-semibold">WhatsApp</span>
+</a>
+
+<!-- Footer -->
+<footer class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-300 pt-16 pb-10 transition-colors duration-300">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+
+    <!-- Brand -->
+    <div>
+      <h3 class="text-3xl font-bold text-white-300 dark:text-white mb-4">
+        Gro<span class="text-yellow-400">cify</span>
+      </h3>
+      <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+        Delivering fresh groceries to your doorstep in just 10 minutes.
+        Fast, affordable & reliable.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h4 class="text-gray-900 dark:text-white font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a href="#" class="hover:text-yellow-400 transition">Home</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">About</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">Features</a></li>
+        <li><a href="#" class="hover:text-yellow-400 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h4 class="text-gray-900 dark:text-white font-semibold mb-4">Contact</h4>
+      <ul class="space-y-3">
+        <li>📍 123 Fresh Market Street</li>
+        <li>📞 +1 234 567 890</li>
+        <li>📧 support@grocify.com</li>
+        <li>⏰ Open 24/7</li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h4 class="text-gray-900 dark:text-white font-semibold mb-4">Subscribe</h4>
+      <p class="text-gray-600 dark:text-gray-400 mb-4">Get exclusive offers & discounts.</p>
+      <div class="flex">
+        <input type="email" placeholder="Your email"
+          class="w-full px-4 py-2 rounded-l-lg bg-white/90 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-yellow-400 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 transition-colors duration-300">
+        <button class="bg-yellow-400 px-5 rounded-r-lg text-black font-semibold hover:bg-yellow-500 transition">
+          →
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center text-gray-500 dark:text-gray-400 mt-12 border-t border-gray-300 dark:border-gray-700 pt-6 transition-colors duration-300">
+    © 2026 Grocify. All Rights Reserved.
+  </div>
+</footer>
+<script>
+  const whatsappBtn = document.getElementById('whatsappBtn');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 200) { // Show after scrolling 200px
+      whatsappBtn.classList.remove('opacity-0', 'pointer-events-none');
+      whatsappBtn.classList.add('opacity-100', 'pointer-events-auto');
+    } else {
+      whatsappBtn.classList.add('opacity-0', 'pointer-events-none');
+      whatsappBtn.classList.remove('opacity-100', 'pointer-events-auto');
+    }
+  });
+</script>
+</body>
+</html>
